@@ -1,0 +1,14 @@
+FTP:
+Host: 89.116.115.79
+Porta: 21
+Usuário: u870850551.profgui
+Senha: Projavalia+2025
+ 
+BANCO DE DADOS MYSQL:
+Endereço: https://auth-db1311.hstgr.io/index.php?db=u870850551_projprofgui
+Banco de dados: u870850551_projprofgui
+Usuário: u870850551_profgui
+Senha: D9Q~LtMn*
+ 
+Endereço:
+https://blanchedalmond-toad-278809.hostingersite.com/
